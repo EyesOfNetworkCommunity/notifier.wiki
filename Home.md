@@ -31,6 +31,6 @@ Exemple 1 :
  * Example if you have a specific command to send custom email on CRITICAL state, the command ___must be___ in format « command-nameSTATE ». You choose all name of « command-name » but the ending is compulsory in tune with nagios state. (See notifier.cfg for explicit examples)
 
 ## Important
-On versions greater than 2.0, *you must* ensure than database is created.
+On versions greater than 2.0, *you must* ensure than database is created before using notifier.
 
 
