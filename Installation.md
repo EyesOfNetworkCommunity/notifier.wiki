@@ -14,19 +14,19 @@ You will get [latest stable release](https://github.com/EyesOfNetworkCommunity/n
 
 With git :
 ```bash
-git clone https://github.com/EyesOfNetworkCommunity/notifier -b 2.1
+git clone https://github.com/EyesOfNetworkCommunity/notifier -b 2.1-1
 ```
 Next, jump to [Create database](#Create database)
 
 With release archive : 
 ```bash
-curl -O https://github.com/EyesOfNetworkCommunity/notifier/archive/2.1.tar.gz
+curl -O https://github.com/EyesOfNetworkCommunity/notifier/archive/2.1-1.tar.gz
 # or
-wget https://github.com/EyesOfNetworkCommunity/notifier/archive/2.1.tar.gz
+wget https://github.com/EyesOfNetworkCommunity/notifier/archive/2.1-1.tar.gz
 ```
 Next to get archive, you'll extract it
 ```bash
-tar xf 2.1.tar.gz -C notifier-2.1
+tar xf 2.1-1.tar.gz -C notifier-2.1-1
 ```
 
 ### Create database
@@ -43,7 +43,7 @@ When you've correctly configured script, you could run it with :
 ### Create notification commands
 Before this, you'll create link from your notifier folder : 
 ```bash 
-ln -s /srv/eyesofnetwork/notifier-2.1 /srv/eyesofnetwork/notifier
+ln -s /srv/eyesofnetwork/notifier-2.1-1 /srv/eyesofnetwork/notifier
 ```
 Next step is to configure your monitoring solution to use notifier.  
 To this, you'll create one nagios ressource according to your notifier location path : 
