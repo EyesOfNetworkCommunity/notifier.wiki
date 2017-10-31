@@ -58,7 +58,7 @@ All fiels in bold could be comma separated to specify multiples values.
 
 You could mix hostgroups and hosts in same rules. Same for service/servicegroups.
 
-state : UP, DOWn, UNREACHABLE, … (to host) / UP, CRITICAL, WARNING, … (to service)
+state : UP, DOWN, UNREACHABLE, … (to host) / UP, CRITICAL, WARNING, … (to service)
 dayofweek : mon,tue,web,thu,fri,sat,sun (could be \*)
 
 You have two availables wildcard could be used in rules :
