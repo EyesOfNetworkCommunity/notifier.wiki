@@ -27,8 +27,8 @@ This is to the original content of file.
 ```
 
 ## Fields
-**debug** : Active debug for notifier.
-**log\_file** : Path to debug log file.
-**Command** : Contain list of commands could be launched by notifier.
-  **host** : Specifics command for host or hostgroup notifications.
-  **service** : Specifics command for service or servicegroup notifications.
+  * **debug** : Active debug for notifier.  
+  * **log\_file** : Path to debug log file.  
+  * **Command** : Contain list of commands could be launched by notifier.  
+    * **host** : Specifics command for host or hostgroup notifications.  
+    * **service** : Specifics command for service or servicegroup notifications.  
